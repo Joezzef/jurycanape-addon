@@ -1,0 +1,23 @@
+name: Le Jury du Canapé
+version: "0.1.2"
+slug: jurycanape
+description: Soirée Miss France entre amis — notes, pronostics et stats en direct.
+arch:
+  - aarch64
+startup: application
+boot: auto
+init: false
+# un simple fichier JSON dans /data : sauvegarde à chaud sans risque
+backup: hot
+timeout: 15
+watchdog: http://[HOST]:[PORT:3000]/api/health
+ports:
+  3000/tcp: null
+ports_description:
+  3000/tcp: Accès direct depuis le réseau local (désactivé ; le tunnel passe par le réseau interne)
+options:
+  party_password: ''
+schema:
+  party_password: password
+  participants: str?
+image: ghcr.io/joezzef/jurycanape-addon-{arch}

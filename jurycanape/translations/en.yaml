@@ -1,0 +1,7 @@
+configuration:
+  party_password:
+    name: Party password
+    description: Share it with your guests. Changing it signs everyone out.
+  participants:
+    name: Participants
+    description: Comma-separated first names; the first one runs the show.

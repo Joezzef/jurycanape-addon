@@ -1,0 +1,7 @@
+configuration:
+  party_password:
+    name: Mot de passe de la soirée
+    description: À donner aux invités. Le changer déconnecte tout le monde.
+  participants:
+    name: Participants
+    description: Prénoms séparés par des virgules ; le premier a la régie.
